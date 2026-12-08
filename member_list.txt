@@ -1,16 +1,1 @@
-[
-  {
-    "id": 1515150789709135963,
-    "name": "노래봇",
-    "display_name": "노래봇",
-    "money": 0,
-    "money_date": 0
-  },
-  {
-    "id": 713694631073677352,
-    "name": "shrfs",
-    "display_name": "qorwldn100",
-    "money": 5000,
-    "money_date": "2026-07-23"
-  }
-]
+[{ "id": 1515150789709135963, "name": "노래봇", "display_name": "노래봇", "money": 0, "money_date": 0 }, { "id": 713694631073677352, "name": "shrfs", "display_name": "qorwldn100", "money": 5000, "money_date": "2026-07-23" }]
