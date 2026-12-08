@@ -46,7 +46,7 @@ daily_money = 10000
 
 def save_members():
     # Save member data to JSON-formatted text file
-    with open("멤버목록.txt", "w", encoding="utf-8") as file:
+    with open("member_list.txt", "w", encoding="utf-8") as file:
         json.dump(member_list, file, ensure_ascii=False, indent=2)
 
 
@@ -90,7 +90,7 @@ async def on_ready():
     guild = bot.get_guild(1515151778608582767)
 
     try:
-        with open("멤버목록.txt", "r", encoding="utf-8") as file:
+        with open("member_list.txt", "r", encoding="utf-8") as file:
             member_list = json.load(file)
     except FileNotFoundError:
         member_list = []
